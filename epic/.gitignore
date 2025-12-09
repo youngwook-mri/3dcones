@@ -1,0 +1,15 @@
+*
+
+!.gitignore
+!GRASS_README.txt
+!Imakefile
+!Imakefile.common
+!RealTimeProcessing_UserGuide.pdf
+!RtpDemo.e
+!RtpDemo.h
+!grad_rf_grass.globals.h
+!grad_rf_grass.h
+!grass.e
+!grass.h
+!grassProtocols
+!grassTutorial.e
